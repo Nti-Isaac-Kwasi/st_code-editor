@@ -1,0 +1,6 @@
+{
+  "name": "HTML Studio",
+  "description": "A lightweight, browser-based HTML, CSS, and JavaScript coding environment with live sandboxed preview, integrated console, local project persistence, and export tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
